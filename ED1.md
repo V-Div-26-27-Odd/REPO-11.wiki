@@ -8,6 +8,7 @@ To develop a photogrammetry-based system that captures multiple images of an obj
 1.2Basic surevy and requirements:
 
 <img width="695" height="504" alt="WhatsApp Image 2026-10-05 at 3 08 32 PM" src="https://github.com/user-attachments/assets/81a55234-8132-474b-b3b5-15c705776570" />
+1.3Identify the clients objectives:
 
 
 
