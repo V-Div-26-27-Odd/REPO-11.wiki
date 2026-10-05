@@ -2,8 +2,7 @@
 Function clustering;
 <img width="861" height="470" alt="image" src="https://github.com/user-attachments/assets/1537ff99-94e7-4295-a58a-94ddc9df40d0" />
 
-4.2 Activity 2:
-Sub-Systems List;
+4.2 Activity 2: Sub-Systems List;
 <img width="495" height="130" alt="image" src="https://github.com/user-attachments/assets/cb2743cc-0315-4ed0-ae8a-6ca5c3691427" />
 
 4.3 Activity 3: Interaction Details;
