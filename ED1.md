@@ -17,6 +17,8 @@ Table 3: Objectives identified
 
 
 Problem Definition Version 1.1
+<img width="1600" height="654" alt="image" src="https://github.com/user-attachments/assets/72dcbcec-89c1-4359-9871-d512b6cebbd3" />
+
 To develop a photogrammetry-based system that captures multiple images of an object from different angles to cover 360 degrees, uses them to generate an accurate 3D model, estimates the camera-to-object distance, minimizes time and effort required for manual measurement, and provides reliable digital data useful for design, inspection, documentation and analysis.
 1.4 Identifying constraints
 Step 1: Prepare a list of design constraints
