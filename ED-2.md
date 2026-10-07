@@ -1,5 +1,4 @@
 2.1   Activity 1:
-
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -774,25 +773,25 @@ table.MsoTableGrid
 
 Activity 1
 --
-1 | Place the   object | Provide object   holder/platform
-2 | Rotate the   object | Rotate using   stepper motor
-3 | Capture object   images | Control camera   module
-4 | Move/Rotate the   camera | Provide   motorized camera movement
-5 | Get clear   images | Provide proper   camera focus and positioning
-6 | Detect the   object | Use   camera/image-processing system
-7 | Get multiple   views | Capture images   from different angles
-8 | Process the   captured images | Use   image-processing/ software algorithm
-9 | Generate the   model | Perform   photogrammetry/3D reconstruction
-10 | View the result | Display the   processed output
-11 | See the 2-D   image | Display   captured image on LCD/display
-12 | Control the   system | Use ESP 32 as   controller
-13 | Store the   captured data | Provide memory   /data storage
-14 | Get accurate   output | Synchronize   camera ,motor and processing
-15 | Get scale   reference | Use a   calibrated calibration target or ArUco markers on the platform.
-16 | Scan objects   with complex textures or reflections | Implement   cross-polarization lighting filtration using polarized lens filters.
-17 | Reduce   background interference | Employ   automated background masking algorithms or chroma-keying isolation.
-18 | Optimize model   file size | Execute mesh   decimation and texture atlas compression routines.
-19 | Export model   for external use | Provide   multi-format export capabilities (such as .OBJ, .STL, or .FBX) via file   system handlers.
+1 | Place the object | Provide object holder/platform
+2 | Rotate the object | Rotate using stepper motor
+3 | Capture object images | Control camera module
+4 | Move/Rotate the camera | Provide motorized camera   movement
+5 | Get clear images | Provide proper camera focus and   positioning
+6 | Detect the object | Use camera/image-processing   system
+7 | Get multiple views | Capture images from different   angles
+8 | Process the captured images | Use image-processing/ software   algorithm
+9 | Generate the model | Perform photogrammetry/3D   reconstruction
+10 | View the result | Display the processed output
+11 | See the 2-D image | Display captured image on   LCD/display
+12 | Control the system | Use ESP 32 as controller
+13 | Store the captured data | Provide memory /data storage
+14 | Get accurate output | Synchronize camera ,motor and   processing
+15 | Get scale reference | Use a calibrated calibration   target or ArUco markers on the platform.
+16 | Scan objects with complex   textures or reflections | Implement cross-polarization   lighting filtration using polarized lens filters.
+17 | Reduce background interference | Employ automated background   masking algorithms or chroma-keying isolation.
+18 | Optimize model file size | Execute mesh decimation and   texture atlas compression routines.
+19 | Export model for external use | Provide multi-format export   capabilities (such as .OBJ, .STL, or .FBX) via file system handlers.
 
 
 
@@ -800,6 +799,7 @@ Activity 1
 </body>
 
 </html>
+
 
 
 2.2  Activity 2: Function Tree
