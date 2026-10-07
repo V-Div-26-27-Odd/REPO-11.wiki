@@ -740,6 +740,29 @@ div.WordSection1
 	mso-font-kerning:1.0pt;
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
+table.MsoTableGrid
+	{mso-style-name:"Table Grid";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-priority:39;
+	mso-style-unhide:no;
+	border:solid windowtext 1.0pt;
+	mso-border-alt:solid windowtext .5pt;
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-border-insideh:.5pt solid windowtext;
+	mso-border-insidev:.5pt solid windowtext;
+	mso-para-margin:0cm;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	mso-bidi-font-size:10.5pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
 </style>
 <![endif]-->
 </head>
@@ -748,27 +771,27 @@ div.WordSection1
 <!--StartFragment-->
 
 
-Activity   1 |  
--- | --
-1 | Place   the object | Provide   object holder/platform
-2 | Rotate   the object | Rotate   using stepper motor
+Activity 1
+--
+1 | Place the   object | Provide   object holder/platform
+2 | Rotate the   object | Rotate using   stepper motor
 3 | Capture   object images | Control   camera module
 4 | Move/Rotate   the camera | Provide   motorized camera movement
-5 | Get   clear images | Provide   proper camera focus and positioning
-6 | Detect   the object | Use   camera/image-processing system
-7 | Get   multiple views | Capture   images from different angles
-8 | Process   the captured images | Use   image-processing/ software algorithm
-9 | Generate   the model | Perform   photogrammetry/3D reconstruction
-10 | View   the result | Display   the processed output
-11 | See the   2-D image | Display   captured image on LCD/display
-12 | Control   the system | Use ESP   32 as controller
-13 | Store   the captured data | Provide   memory /data storage
-14 | Get   accurate output | Synchronize   camera ,motor and processing
-15 | Get   scale reference | Use a   calibrated calibration target or ArUco markers on the platform.
-16 | Scan   objects with complex textures or reflections | Implement   cross-polarization lighting filtration using polarized lens filters.
+5 | Get clear   images | Provide   proper camera focus and positioning
+6 | Detect the   object | Use   camera/image-processing system
+7 | Get multiple   views | Capture   images from different angles
+8 | Process the   captured images | Use   image-processing/ software algorithm
+9 | Generate the   model | Perform   photogrammetry/3D reconstruction
+10 | View the   result | Display the   processed output
+11 | See the 2-D   image | Display   captured image on LCD/display
+12 | Control the   system | Use ESP 32 as   controller
+13 | Store the   captured data | Provide   memory /data storage
+14 | Get accurate   output | Synchronize   camera ,motor and processing
+15 | Get scale   reference | Use a   calibrated calibration target or ArUco markers on the platform.
+16 | Scan objects   with complex textures or reflections | Implement   cross-polarization lighting filtration using polarized lens filters.
 17 | Reduce   background interference | Employ   automated background masking algorithms or chroma-keying isolation.
-18 | Optimize   model file size | Execute   mesh decimation and texture atlas compression routines.
-19 | Export   model for external use | Provide   multi-format export capabilities (such as .OBJ, .STL, or .FBX) via file   system handlers.
+18 | Optimize   model file size | Execute mesh   decimation and texture atlas compression routines.
+19 | Export model   for external use | Provide   multi-format export capabilities (such as .OBJ, .STL, or .FBX) via file   system handlers.
 
 
 
@@ -776,6 +799,7 @@ Activity   1 |  
 </body>
 
 </html>
+
 
 2.2  Activity 2: Function Tree
 <img width="1708" height="903" alt="Screenshot 2026-10-05 150331" src="https://github.com/user-attachments/assets/5936e553-a846-44bf-a1b9-1da404a59b23" />
