@@ -167,11 +167,165 @@ td
 
 1.2Basic surevy and requirements:
 
-<img width="695" height="504" alt="WhatsApp Image 2026-10-05 at 3 08 32 PM" src="https://github.com/user-attachments/assets/81a55234-8132-474b-b3b5-15c705776570" />
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{text-align:center;}
+-->
+</style>
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+Aspect | Findings | Implications for our design
+-- | -- | --
+Target Users | .Students(engineering,design) | .Keep it simple to use
+  | .Small businesses(3D models,product listing) | .Affordable and compact
+  | .Reasearchers/hobbyists | .Works for small and medium objects
+  |   |  
+Current Solutions | .DSLR/phone+manual rotation | .Need automation
+  | .Multi-camerarigs | .Lower cost than professional scanners
+  | .Expensive professional scanners | .Easier setup than manual methods
+  |   |  
+Pain Points | .Time consuming | .Automate rotation+capture
+  | .Inconsisitent photo angles/overlap | .Ensure proper overlap and coverage
+  | .Expensive equipment | .Keep cost low
+  | .Requires technical knowledge | .User-friendly interface
+  |   |  
+Desired Features(from users) | . 360dg capture | . 360dg turnable
+  | .Adjustable rotation speed | .Variable speed control
+  | .Good lighting | .LED lighting
+  | .Easy software/PC connection | .USB/Wi-Fi data transfer
+
+
+
+</body>
+
+</html>
+
+
+
+
 1.3Identify the clients objectives:
 Step 1: Prepare a list of design objectives
 Table 3: Objectives identified
-<img width="1210" height="803" alt="WhatsApp Image 2026-10-05 at 3 28 33 PM" src="https://github.com/user-attachments/assets/0d9ab3c0-4798-4da4-8401-a191a79ec8cb" />
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{text-align:center;}
+-->
+</style>
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+NO. | Objective Question | Answer
+-- | -- | --
+2 | Does it capture images of an object from different angles? | It captures 360dg images
+5 | It should generate accurate 3d model of object? | It generates an accurate 3d model
+10 | It should reduce time and effort required for manual measurement | Yes it does
+14 | it should provide the digital data useful for design inspection   documentation and analysis | It provides
+19 | it should estimate the gap between object and camera? | It estimates
+
+
+
+</body>
+
+</html>
 
 
 
@@ -182,7 +336,80 @@ To develop a photogrammetry-based system that captures multiple images of an obj
 1.4 Identifying constraints
 Step 1: Prepare a list of design constraints
 Table 4: Identifying constraints
-<img width="1600" height="896" alt="image" src="https://github.com/user-attachments/assets/226cf24b-f2e0-449f-a6bc-916906df79d5" />
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{text-align:center;}
+-->
+</style>
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+No. | Constraint Question | Answer
+-- | -- | --
+3 | Should accuracy depend on camera resolution and calibration? | Accuracy depends on camera resolution, calibration and lens quality
+6 | Should it require proper lighting to capture clear and consistent images? | Yes, proper and uniform lighting is required
+9 | Should the object remain stationary during image capture? | Yes, it should remain stationary
+11 | Should it be portable? | Yes
+12 | Should it store images for long-term use? | Yes, it stores the images
+13 | Should it store images manually with date and time? | Yes, it stores images with date and time
+15 | Should processing a large number of images require considerable computing   power and storage? | Yes, it has sufficient computing power and storage
+16 | Should it be a visualized prototype for the customer? | Yes
+17 | Should there be sufficient overlap between images to match common points? | Yes, it will have sufficient overlap
+
+
+
+</body>
+
+</html>
 
 
 
@@ -192,7 +419,79 @@ The system accuracy is constrained by camera resolution, calibration and lens qu
 1.5 Establish function's
 Step 1: Prepare a list of design functions
 Table 5: Identified functions
-<img width="1600" height="654" alt="image" src="https://github.com/user-attachments/assets/72dcbcec-89c1-4359-9871-d512b6cebbd3" />
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{text-align:center;}
+-->
+</style>
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+No. | Function question | Answer
+-- | -- | --
+1 | Does it capture images? | It captures images
+4 | Should it detect features? | It detects common features
+7 | Should it recognize 3D reconstruction? | Yes, it reconstructs 3D shapes
+8 | Should it measure the dimensions, shapes and geometry of the object? | Yes, it measures them
+18 | Should it create maps, orthophotos and terrain models? | Yes, it creates them
+
+
+
+</body>
+
+</html>
+
+
+
 
 Problem Definition version 1.3
 To develop a photogrammetry-based system that captures multiple images of an object from different angles to cover 360 degrees, uses them to generate an accurate 3D model, estimates the camera-to-object distance, minimizes time and effort required for manual measurement, and provides reliable digital data useful for design, inspection, documentation and analysis.
