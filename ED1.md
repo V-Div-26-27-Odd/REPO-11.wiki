@@ -255,6 +255,7 @@ Desired Features(from users) | . 360dg capture | . 360dg turnable
 
 1.3Identify the clients objectives:
 Step 1: Prepare a list of design objectives
+
 Table 3: Objectives identified
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -333,9 +334,10 @@ NO. | Objective Question | Answer
 Problem Definition Version 1.1
 
 To develop a photogrammetry-based system that captures multiple images of an object from different angles to cover 360 degrees, uses them to generate an accurate 3D model, estimates the camera-to-object distance, minimizes time and effort required for manual measurement, and provides reliable digital data useful for design, inspection, documentation and analysis.
-1.4 Identifying constraints
+
 Step 1: Prepare a list of design constraints
-Table 4: Identifying constraints
+
+Table 4: Identifying constraints 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -417,7 +419,9 @@ Problem Definition version 1.2
 To develop a photogrammetry-based system that captures multiple images of an object from different angles to cover 360 degrees, uses them to generate an accurate 3D model, estimates the camera-to-object distance, minimizes time and effort required for manual measurement, and provides reliable digital data useful for design, inspection, documentation and analysis.
  The system should be portable, must store images for long-term with date and time stamping, provide a visualized prototype for the customer, and must have considerable computing power and storage to process a large number of images.
 1.5 Establish function's
+
 Step 1: Prepare a list of design functions
+
 Table 5: Identified functions
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
