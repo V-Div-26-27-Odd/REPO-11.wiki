@@ -1035,16 +1035,16 @@ Total |   | 0 | -16 | -21 | 12
 
 3.2 Activity 2: Concept Design's;
 Concept 1;
-<img width="1189" height="1600" alt="image" src="https://github.com/user-attachments/assets/990b938b-63df-4b5d-a48d-93915e016afa" />
+<img width="1494" height="1008" alt="WhatsApp Image 2026-10-08 at 11 31 17 AM" src="https://github.com/user-attachments/assets/a86c5a9c-c949-41c6-bf50-16152e346a50" />
 
 Concept 2;
-<img width="1280" height="919" alt="WhatsApp Image 2026-10-05 at 12 08 13 AM" src="https://github.com/user-attachments/assets/2366fa2c-7609-4999-b31d-dee0c1359312" />
+<img width="1280" height="960" alt="WhatsApp Image 2026-10-08 at 11 13 18 AM" src="https://github.com/user-attachments/assets/634a3359-9a58-4d0e-b9a8-b409c66b9789" />
+
 
 Concept 3;
-<img width="1600" height="1004" alt="image" src="https://github.com/user-attachments/assets/34e7336e-cedf-4d68-a37c-e4bd07aea85e" />
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/23ff3f0f-1f7d-4bde-9cab-437b8d41ce22" />
+
 
 Concept 4;
-<img width="1600" height="758" alt="WhatsApp Image 2026-10-05 at 12 07 57 AM" src="https://github.com/user-attachments/assets/e8868019-b9e1-41ec-8a18-9b006781b107" />
+<img width="1280" height="960" alt="WhatsApp Image 2026-10-08 at 11 13 17 AM" src="https://github.com/user-attachments/assets/1e35b757-d72b-41ea-afae-cc7cca02d6e0" />
 
-Concept 5;
-<img width="1602" height="726" alt="image" src="https://github.com/user-attachments/assets/524fbeb2-8c51-4131-b157-41744ec91f05" />
