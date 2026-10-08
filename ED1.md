@@ -16,7 +16,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -129,7 +129,7 @@ td
 	mso-pattern:black none;
 	white-space:normal;}
 -->
-</style>
+
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -180,7 +180,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -218,7 +218,7 @@ td
 .xl65
 	{text-align:center;}
 -->
-</style>
+
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -269,7 +269,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -307,7 +307,7 @@ td
 .xl65
 	{text-align:center;}
 -->
-</style>
+
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -349,7 +349,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -387,7 +387,7 @@ td
 .xl65
 	{text-align:center;}
 -->
-</style>
+
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -415,7 +415,7 @@ No. | Constraint Question | Answer
 
 Problem Definition version 1.2
 To develop a photogrammetry-based system that captures multiple images of an object from different angles to cover 360 degrees, uses them to generate an accurate 3D model, estimates the camera-to-object distance, minimizes time and effort required for manual measurement, and provides reliable digital data useful for design, inspection, documentation and analysis.
-The system accuracy is constrained by camera resolution, calibration and lens quality, and requires proper and uniform lighting to capture clear images while the object remains stationary. It must maintain sufficient image overlap to match common points, and transparent, reflective or very dark surfaces remain difficult to scan accurately. The system should be portable, must store images for long-term with date and time stamping, provide a visualized prototype for the customer, and must have considerable computing power and storage to process a large number of images.
+ The system should be portable, must store images for long-term with date and time stamping, provide a visualized prototype for the customer, and must have considerable computing power and storage to process a large number of images.
 1.5 Establish function's
 Step 1: Prepare a list of design functions
 Table 5: Identified functions
@@ -432,7 +432,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -470,7 +470,7 @@ td
 .xl65
 	{text-align:center;}
 -->
-</style>
+
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -495,7 +495,7 @@ No. | Function question | Answer
 
 Problem Definition version 1.3
 To develop a photogrammetry-based system that captures multiple images of an object from different angles to cover 360 degrees, uses them to generate an accurate 3D model, estimates the camera-to-object distance, minimizes time and effort required for manual measurement, and provides reliable digital data useful for design, inspection, documentation and analysis.
-The system accuracy is constrained by camera resolution, calibration and lens quality, and requires proper and uniform lighting to capture clear images while the object remains stationary. It must maintain sufficient image overlap to match common points, and transparent, reflective or very dark surfaces remain difficult to scan accurately. The system should be portable, must store images for long-term with date and time stamping, provide a visualized prototype for the customer, and must have considerable computing power and storage to process a large number of images.
+ The system should be portable, must store images for long-term with date and time stamping, provide a visualized prototype for the customer, and must have considerable computing power and storage to process a large number of images.
 To develop a system that captures images, detects common features between them, performs 3D reconstruction of shapes, measures the dimensions, shape and geometry of the object, and creates maps, orthophotos and terrain models.
 
 
