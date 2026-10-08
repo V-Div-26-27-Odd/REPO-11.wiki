@@ -643,7 +643,7 @@ href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -723,9 +723,9 @@ href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Table Normal";
@@ -751,7 +751,7 @@ div.WordSection1
 	mso-font-kerning:1.0pt;
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
-</style>
+
 <![endif]-->
 </head>
 
@@ -787,7 +787,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -1009,7 +1009,7 @@ td
 	mso-pattern:black none;
 	white-space:normal;}
 -->
-</style>
+
 </head>
 
 <body link="#467886" vlink="#96607D">
