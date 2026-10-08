@@ -18,7 +18,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -92,7 +92,7 @@ td
 	border-left:1.0pt solid black;
 	white-space:normal;}
 -->
-</style>
+
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -125,7 +125,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/anupa/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -229,7 +229,7 @@ td
 	mso-pattern:black none;
 	white-space:normal;}
 -->
-</style>
+
 </head>
 
 <body link="#467886" vlink="#96607D">
