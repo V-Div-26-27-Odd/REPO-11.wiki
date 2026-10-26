@@ -22,7 +22,7 @@ Camera alignment: The software determines the positions and angles of the camera
 3D reconstruction: The software calculates the object's shape and creates a 3D model.
 Model processing: The final model is refined and prepared for use.
 Photogrammetry generally follows three main stages: image acquisition, model reconstruction, and post-processing. 
-Repositum
+
 
 
 
@@ -77,10 +77,13 @@ Here are three examples of published patent records.
 * It can be used for surveying and engineering measurements.
 * It supports digital documentation of buildings and historical objects.
 * It allows objects to be examined from different angles in a digital environment.
-* Page 6: Limitations of Photogrammetry
+
+
+
+**Limitations of Photogrammetry**;
 * Blurry photographs can reduce model quality.
 * Poor lighting can affect image matching.
-* Shiny or textureless surfaces can be difficult to reconstruct.
+* Shiny or texture-less surfaces can be difficult to reconstruct.
 * Processing many photographs may require a powerful computer.
 
 
