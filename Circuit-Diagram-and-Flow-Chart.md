@@ -5,4 +5,4 @@ Circuit Diagram
 
 Flow Chart
 
-<img width="2000" height="5776" alt="image" src="https://github.com/user-attachments/assets/8897ba22-a678-4693-bae7-eea6ab5daea8" />
+<img width="719" height="1280" alt="image" src="https://github.com/user-attachments/assets/a81cf01e-1a1b-42fd-8e9e-c3a7a11508b8" />
