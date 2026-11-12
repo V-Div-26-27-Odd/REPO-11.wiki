@@ -1,7 +1,6 @@
 Base
 <img width="943" height="470" alt="image" src="https://github.com/user-attachments/assets/183daa91-3107-4465-a199-fde1427771a8" />
 
-
 DC Motor 
 <img width="746" height="573" alt="image" src="https://github.com/user-attachments/assets/bbea8edb-4937-4814-a445-3e95f594fe96" />
 
