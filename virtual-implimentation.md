@@ -17,3 +17,27 @@ Stand
 
 <img width="482" height="566" alt="image" src="https://github.com/user-attachments/assets/e6fd07b1-d177-4def-aab2-f213fc76f39c" />
 
+
+Base DC motor 
+
+
+<img width="672" height="498" alt="image" src="https://github.com/user-attachments/assets/f691cc42-241d-4250-a4de-a233e2b09fda" />
+
+
+
+Camera Holder
+
+
+<img width="573" height="473" alt="image" src="https://github.com/user-attachments/assets/7150d164-fe8a-4d69-b940-8b35beb7d0ba" />
+
+
+
+Final Assembly Part
+
+
+<img width="667" height="550" alt="image" src="https://github.com/user-attachments/assets/1e04647d-d899-416c-89c0-b58b5c6c3c3a" />
+
+
+
+
+
