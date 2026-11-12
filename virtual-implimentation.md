@@ -31,6 +31,7 @@ Base with DC Motor
 
 Final Assembly Part
 
-<img width="672" height="498" alt="image" src="https://github.com/user-attachments/assets/74832deb-d8e0-463d-8375-d3de99222544" />
+<img width="667" height="550" alt="image" src="https://github.com/user-attachments/assets/ea2550a8-68cc-4a84-a5fe-a4caf34ddbaa" />
+
 
 
